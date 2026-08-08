@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FraudShield AI — Real-Time AI Protection Against Digital Scams</title>
+    <meta name="description" content="FraudShield AI detects suspicious scam communication, analyzes content using AI/NLP, identifies scam type and red flags, calculates risk score, and provides safety actions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ═══ Background Effects ═══ -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- ═══ Header ═══ -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16 2L4 8v8c0 7.732 5.12 14.952 12 16.8 6.88-1.848 12-9.068 12-16.8V8L16 2z" fill="url(#shield-grad)" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/>
+                        <path d="M16 7l-7 3.5v5c0 4.832 3.2 9.345 7 10.5 3.8-1.155 7-5.668 7-10.5v-5L16 7z" fill="rgba(0,0,0,0.3)"/>
+                        <path d="M14 16l-2-2 1.4-1.4L14 13.2l3.6-3.6L19 11l-5 5z" fill="#10b981"/>
+                        <defs>
+                            <linearGradient id="shield-grad" x1="4" y1="2" x2="28" y2="26.8">
+                                <stop stop-color="#3b82f6"/><stop offset="1" stop-color="#6366f1"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-name">FraudShield AI</span>
+                    <span class="logo-tagline">Real-Time Scam Protection</span>
+                </div>
+            </div>
+            <nav class="nav" id="nav">
+                <a href="#analyze" class="nav-link active" data-section="analyze">Analyze</a>
+                <a href="#demo" class="nav-link" data-section="demo">Demo Scenarios</a>
+                <a href="#history" class="nav-link" data-section="history">Scan History</a>
+                <a href="#safety" class="nav-link" data-section="safety">Safety Tips</a>
+            </nav>
+            <div class="header-status">
+                <div class="status-dot"></div>
+                <span>Protection Active</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══ Main Content ═══ -->
+    <main class="main">
+        <!-- ═══ Hero Section ═══ -->
+        <section class="hero" id="hero">
+            <div class="hero-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                AI-Powered Scam Detection
+            </div>
+            <h1 class="hero-title">
+                <span class="gradient-text">Detect</span> • 
+                <span class="gradient-text">Understand</span> • 
+                <span class="gradient-text">Protect</span>
+            </h1>
+            <p class="hero-subtitle">Real-time AI protection against digital scams. Analyze suspicious messages, calls, and communications instantly.</p>
+            
+            <!-- Pipeline Visual -->
+            <div class="pipeline">
+                <div class="pipeline-stage" id="pipeline-detect">
+                    <div class="pipeline-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    </div>
+                    <div class="pipeline-label">DETECT</div>
+                    <div class="pipeline-desc">SMS / WhatsApp / Call</div>
+                </div>
+                <div class="pipeline-arrow">→</div>
+                <div class="pipeline-stage" id="pipeline-understand">
+                    <div class="pipeline-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <div class="pipeline-label">UNDERSTAND</div>
+                    <div class="pipeline-desc">NLP + Context</div>
+                </div>
+                <div class="pipeline-arrow">→</div>
+                <div class="pipeline-stage" id="pipeline-classify">
+                    <div class="pipeline-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <div class="pipeline-label">CLASSIFY</div>
+                    <div class="pipeline-desc">Scam Type + Risk</div>
+                </div>
+                <div class="pipeline-arrow">→</div>
+                <div class="pipeline-stage" id="pipeline-protect">
+                    <div class="pipeline-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <div class="pipeline-label">PROTECT</div>
+                    <div class="pipeline-desc">Alert + Action</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ Analyze Section ═══ -->
+        <section class="section" id="analyze">
+            <div class="section-header">
+                <h2>Analyze Suspicious Communication</h2>
+                <p>Paste any suspicious SMS, WhatsApp message, or call transcript for instant AI-powered scam analysis.</p>
+            </div>
+            
+            <div class="analyze-container">
+                <div class="input-panel">
+                    <div class="input-tabs">
+                        <button class="input-tab active" data-type="sms">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            SMS
+                        </button>
+                        <button class="input-tab" data-type="whatsapp">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            WhatsApp
+                        </button>
+                        <button class="input-tab" data-type="call_transcript">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Call Transcript
+                        </button>
+                    </div>
+                    
+                    <textarea id="messageInput" class="message-input" placeholder="Paste the suspicious message here..." rows="8"></textarea>
+                    
+                    <div class="input-actions">
+                        <button id="analyzeBtn" class="btn-primary" onclick="analyzeMessage()">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            Analyze with FraudShield AI
+                        </button>
+                        <button class="btn-secondary" onclick="clearInput()">Clear</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ Analysis Progress ═══ -->
+        <section class="section hidden" id="analyzing">
+            <div class="analyzing-card">
+                <div class="analyzing-shield">
+                    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M32 4L8 16v16c0 15.464 10.24 29.904 24 33.6 13.76-3.696 24-18.136 24-33.6V16L32 4z" fill="url(#analyze-grad)" opacity="0.15"/>
+                        <path d="M32 4L8 16v16c0 15.464 10.24 29.904 24 33.6 13.76-3.696 24-18.136 24-33.6V16L32 4z" stroke="url(#analyze-grad)" stroke-width="2" fill="none"/>
+                        <defs>
+                            <linearGradient id="analyze-grad" x1="8" y1="4" x2="56" y2="53.6">
+                                <stop stop-color="#3b82f6"/><stop offset="1" stop-color="#6366f1"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <div class="analyzing-pulse"></div>
+                </div>
+                <h3>Analyzing Communication</h3>
+                <div class="analyzing-steps">
+                    <div class="step" id="step-detect"><span class="step-icon">⏳</span> Detecting input patterns...</div>
+                    <div class="step" id="step-understand"><span class="step-icon">⏳</span> Understanding context & intent...</div>
+                    <div class="step" id="step-classify"><span class="step-icon">⏳</span> Classifying scam type...</div>
+                    <div class="step" id="step-score"><span class="step-icon">⏳</span> Calculating risk score...</div>
+                    <div class="step" id="step-protect"><span class="step-icon">⏳</span> Generating protection guidance...</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ Result Section ═══ -->
+        <section class="section hidden" id="result">
+            <!-- Populated by JavaScript -->
+        </section>
+
+        <!-- ═══ Demo Scenarios Section ═══ -->
+        <section class="section hidden" id="demo">
+            <div class="section-header">
+                <h2>Demo Scenarios</h2>
+                <p>Test FraudShield AI with preset scam scenarios. See both detection and non-detection in action.</p>
+            </div>
+            <div class="demo-grid" id="demoGrid">
+                <!-- Populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- ═══ Scan History Section ═══ -->
+        <section class="section hidden" id="history">
+            <div class="section-header">
+                <h2>Scan History</h2>
+                <p>View your previous scam analysis results.</p>
+            </div>
+            <div class="history-list" id="historyList">
+                <div class="empty-state">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.4"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    <p>No scans yet. Analyze a message to get started.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ Safety Tips Section ═══ -->
+        <section class="section hidden" id="safety">
+            <div class="section-header">
+                <h2>Safety Tips</h2>
+                <p>Learn how to recognize and protect yourself from common scam types in India.</p>
+            </div>
+            <div class="safety-grid" id="safetyGrid">
+                <!-- Digital Arrest -->
+                <div class="safety-card">
+                    <div class="safety-icon critical">🚨</div>
+                    <h3>Digital Arrest Scams</h3>
+                    <div class="safety-section">
+                        <h4>What it looks like</h4>
+                        <p>Caller claims to be from CBI, police, or customs and says you're under investigation or digital arrest.</p>
+                    </div>
+                    <div class="safety-section">
+                        <h4>Red Flags</h4>
+                        <ul>
+                            <li>Claims you're linked to money laundering or drug trafficking</li>
+                            <li>Demands you stay on a video call</li>
+                            <li>Asks for immediate money transfer to avoid arrest</li>
+                            <li>Tells you not to tell anyone</li>
+                        </ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What NOT to do</h4>
+                        <ul><li>Do NOT transfer money</li><li>Do NOT share personal documents</li><li>Do NOT stay on the call</li></ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What to do</h4>
+                        <ul><li>Hang up immediately</li><li>Call 1930 (Cyber Crime Helpline)</li><li>Report at cybercrime.gov.in</li></ul>
+                    </div>
+                </div>
+                <!-- UPI Scams -->
+                <div class="safety-card">
+                    <div class="safety-icon high">💳</div>
+                    <h3>UPI / Payment Scams</h3>
+                    <div class="safety-section">
+                        <h4>What it looks like</h4>
+                        <p>Someone sends a collect request claiming it's a refund, or asks you to scan a QR code to "receive" money.</p>
+                    </div>
+                    <div class="safety-section">
+                        <h4>Red Flags</h4>
+                        <ul>
+                            <li>Collect requests from unknown numbers</li>
+                            <li>QR codes for "receiving" money</li>
+                            <li>Requests for UPI PIN</li>
+                        </ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What NOT to do</h4>
+                        <ul><li>Do NOT enter UPI PIN to receive money</li><li>Do NOT scan unknown QR codes</li></ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What to do</h4>
+                        <ul><li>Reject unknown collect requests</li><li>Verify through your bank's app</li></ul>
+                    </div>
+                </div>
+                <!-- Fake Bank Support -->
+                <div class="safety-card">
+                    <div class="safety-icon high">🏦</div>
+                    <h3>Fake Bank Support</h3>
+                    <div class="safety-section">
+                        <h4>What it looks like</h4>
+                        <p>SMS or call claiming to be from your bank, saying your account will be blocked unless you verify KYC.</p>
+                    </div>
+                    <div class="safety-section">
+                        <h4>Red Flags</h4>
+                        <ul>
+                            <li>Account blocking threats</li>
+                            <li>KYC urgency via unofficial channels</li>
+                            <li>Requests for OTP or card details</li>
+                        </ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What NOT to do</h4>
+                        <ul><li>Do NOT share OTP, CVV, or PIN</li><li>Do NOT click links in the message</li></ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What to do</h4>
+                        <ul><li>Call your bank's official number</li><li>Visit the bank branch if needed</li></ul>
+                    </div>
+                </div>
+                <!-- Phishing -->
+                <div class="safety-card">
+                    <div class="safety-icon medium">🔗</div>
+                    <h3>Phishing</h3>
+                    <div class="safety-section">
+                        <h4>What it looks like</h4>
+                        <p>SMS or email with a link to a fake website that looks like a real bank or service.</p>
+                    </div>
+                    <div class="safety-section">
+                        <h4>Red Flags</h4>
+                        <ul>
+                            <li>Suspicious URLs (misspelled domains)</li>
+                            <li>HTTP instead of HTTPS</li>
+                            <li>Urgency to click immediately</li>
+                        </ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What NOT to do</h4>
+                        <ul><li>Do NOT click links in suspicious messages</li><li>Do NOT enter credentials on unknown websites</li></ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What to do</h4>
+                        <ul><li>Verify the URL by visiting the official website directly</li><li>Enable 2FA on all accounts</li></ul>
+                    </div>
+                </div>
+                <!-- Investment Scams -->
+                <div class="safety-card">
+                    <div class="safety-icon high">📈</div>
+                    <h3>Investment Scams</h3>
+                    <div class="safety-section">
+                        <h4>What it looks like</h4>
+                        <p>Messages promising guaranteed high returns on stocks, crypto, or trading with "zero risk".</p>
+                    </div>
+                    <div class="safety-section">
+                        <h4>Red Flags</h4>
+                        <ul>
+                            <li>"Guaranteed returns" or "100% profit"</li>
+                            <li>"Zero risk" claims</li>
+                            <li>Pressure to invest immediately</li>
+                        </ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What NOT to do</h4>
+                        <ul><li>Do NOT invest based on unsolicited messages</li><li>Do NOT join unknown trading groups</li></ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What to do</h4>
+                        <ul><li>Verify with SEBI's registered intermediary list</li><li>Consult a certified financial advisor</li></ul>
+                    </div>
+                </div>
+                <!-- Job/Task Scams -->
+                <div class="safety-card">
+                    <div class="safety-icon medium">💼</div>
+                    <h3>Job / Task Scams</h3>
+                    <div class="safety-section">
+                        <h4>What it looks like</h4>
+                        <p>Work-from-home offers with "simple tasks" that require an upfront registration fee.</p>
+                    </div>
+                    <div class="safety-section">
+                        <h4>Red Flags</h4>
+                        <ul>
+                            <li>Registration or joining fee required</li>
+                            <li>Unrealistic pay per task</li>
+                            <li>Telegram/WhatsApp group recruitment</li>
+                        </ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What NOT to do</h4>
+                        <ul><li>Do NOT pay any fee for a job opportunity</li><li>Do NOT share banking details</li></ul>
+                    </div>
+                    <div class="safety-section">
+                        <h4>What to do</h4>
+                        <ul><li>Verify on official company websites</li><li>Report to cybercrime.gov.in</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ═══ Footer ═══ -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <strong>FraudShield AI</strong> — Real-Time AI Protection Against Digital Scams
+            </div>
+            <div class="footer-disclaimer">
+                AI-generated risk assessment. Verify critical decisions through official channels.
+            </div>
+            <div class="footer-links">
+                <span>National Cyber Crime Helpline: <strong>1930</strong></span>
+                <span>•</span>
+                <span>cybercrime.gov.in</span>
+                <span>•</span>
+                <span>Maxim Code AI Competition</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
