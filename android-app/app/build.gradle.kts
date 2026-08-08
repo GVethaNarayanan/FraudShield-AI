@@ -20,7 +20,7 @@ android {
         }
 
         // API Base URL — configurable per build
-        buildConfigField("String", "API_BASE_URL", "\"http://10.0.2.2:8000\"")
+        buildConfigField("String", "API_BASE_URL", "\"https://fraudshield-ai-q7ug.onrender.com\"")
     }
 
     buildTypes {

@@ -6,6 +6,13 @@
 
 ---
 
+## 🚀 Live Demonstration Links
+- 🌐 **Web Demo Interface**: [https://fraudshield-ai-q7ug.onrender.com/demo/](https://fraudshield-ai-q7ug.onrender.com/demo/)
+- 📄 **API Documentation (Swagger UI)**: [https://fraudshield-ai-q7ug.onrender.com/docs](https://fraudshield-ai-q7ug.onrender.com/docs)
+- ⚙️ **Production Backend API**: [https://fraudshield-ai-q7ug.onrender.com](https://fraudshield-ai-q7ug.onrender.com)
+
+---
+
 ## 1. Problem
 India is experiencing a massive increase in cyber fraud, particularly **"Digital Arrest" scams**. In these scams, fraudsters impersonate government agencies, police, CBI, tax authorities, or banks, psychologically pressuring victims under the threat of arrest or account freezing. 
 
